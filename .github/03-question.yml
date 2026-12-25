@@ -1,0 +1,21 @@
+name: Question
+description: Ask a question about Squad Seed.
+title: "[QUESTION] "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What would you like to know?
+      placeholder: Describe your question...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Include any relevant information.
+    validations:
+      required: false
