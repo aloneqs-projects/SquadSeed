@@ -404,7 +404,7 @@ function Get-AmdStatus {
 		Where-Object {
 			$_.Name -match "AMD|Radeon" -and
 			$_.Name -notmatch "Microsoft Basic|Virtual|Remote"
-		)} | Sort-Object AdapterRam -Descending
+		}) | Sort-Object AdapterRam -Descending
 
 	$GPU = $GPUs | Select-Object -First 1
 
